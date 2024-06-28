@@ -12,4 +12,10 @@ AWS EC2, Heroku, Docker
 
 6. Build a proper backend for front end (BFF). This will expose APIs for the UI and will fetch data from the database. 
 
+7. Introduce an event based mechanism for processing. For example, you fetch the latest house prices.
+For every house price that has changed from the last price, you will have to generate an event and put it in a queue.
+Then we have a subscriber that picks up the changed price and updates the database.
+Technology: kafka
+
+
  
